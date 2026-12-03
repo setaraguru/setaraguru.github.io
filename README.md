@@ -1,2 +1,2 @@
-# smptdaruldakwah.github.io
-SMPTDD
+# setaraguru.github.io
+SETARA GURU
